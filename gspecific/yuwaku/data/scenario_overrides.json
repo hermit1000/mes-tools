@@ -1,0 +1,55 @@
+{
+  "reviewed_fm": {
+    "N_BBAR_7.BIN": {"155F": "1538", "18CB": "18A8", "18FB": "18E2"},
+    "N_CITY_4.BIN": {"2495": "24CE"},
+    "N_ED1_1.BIN": {"1317": "12EF"},
+    "N_EX1_1.BIN": {"0820": "07E9"},
+    "N_EX1_6.BIN": {"1323": "12EC"},
+    "N_HOTE_A.BIN": {"138F": "1358"},
+    "N_YASI_A.BIN": {"0685": "044A", "0B67": "0BC9"}
+  },
+  "pc_specific": {
+    "N_BBAR_7.BIN": {
+      "19DD": " 「응... 더는...\\n",
+      "19FB": "  앗... 빨리 넣어줘요...」\\f"
+    },
+    "N_CITY_1.BIN": {
+      "0EF2": " 「뭐, 당신 나름대로 성의를 보여 주기도 했으니까, 일단\\n",
+      "0F2E": "  여기선 잘 먹었다고 해 둘까.」\\f",
+      "0F73": " 「크으, 너무하네. 그래도 렌즈를 망가뜨린 건 사실이긴\\n",
+      "0FAF": "  하니까.」\\f",
+      "101F": " 「꽤 즐거웠어. 다음에 또 만나자.」\\f",
+      "1058": " 「그래, 다음에 만나면 렌즈 값은 내가 물어줄게.」\\f",
+      "1099": " 「신경 쓰지 않아도 된다니까. 그럼 또 봐.」\\f"
+    },
+    "N_EX1_1.BIN": {
+      "0866": " 그러고 보니 피트니스 클럽에서 마나미 씨를 만났었지\\n",
+      "08A2": " ...에리 짱과 얘기해 볼까? 두 사람이 아는 사이라면\\n",
+      "08DE": " 아직 조사해 볼 방법이 있으니까.\\f"
+    },
+    "N_EX1_5.BIN": {"0C1E": " 「그럼 쿠루미, 나 갔다 올게. 뒤를 부탁해.」\\f"},
+    "N_EX1_6.BIN": {
+      "135B": " 이대로 나가면 패배를 인정하는 셈이잖아!\\f",
+      "13EC": " 아차, 돈, 돈.\\f"
+    },
+    "N_JIMU_4.BIN": {
+      "02E8": " 「이번 의뢰야말로 탐정으로서의 내\\n",
+      "031A": "  인맥과 인덕이 필요한 일이잖아...\\n"
+    },
+    "N_JIMU_5.BIN": {
+      "028C": " 「이번 의뢰야말로 탐정으로서의 내\\n",
+      "02BE": "  자질이 시험대에 오르는 일이잖아...\\n"
+    },
+    "N_JIMU_6.BIN": {
+      "026C": " 「이번 의뢰야말로 탐정으로서의 내\\n",
+      "029E": "  자질이 시험대에 오르는 일이잖아...\\n"
+    },
+    "N_KOEN_1.BIN": {"26A1": " 「괜찮잖아. 이런 것도 더 흥분되지 않아?」\\f"}
+  },
+  "notes": [
+    "reviewed_fm entries reuse FM Korean text at manually checked Japanese command correspondences; retain PC final display control.",
+    "pc_specific covers genuinely different PC lines and necessary resegmentation; FM names/terminology retained.",
+    "N_BBAR_7 19DD/19FB split the single FM 19BA translation over two original PC display records.",
+    "N_JIMU_4/5/6 retain PC-specific 人徳/資質 wording instead of replacing it with the differing FM wording."
+  ]
+}
